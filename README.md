@@ -344,19 +344,19 @@ npm test
 ## 📸 Screenshots
 
 ### Login Page
-![Login](docs/screenshots/login.png)
+![Login](https://github.com/MuhammadAreebKhadim/construct_AI/blob/902bc4ff3c91af79866e37e42be97e9f5fe6085f/docs/Screenshot%202026-12-23%20150816.png)
 
 ### Dashboard
-![Dashboard](docs/screenshots/dashboard.png)
+![Dashboard](https://github.com/MuhammadAreebKhadim/construct_AI/blob/902bc4ff3c91af79866e37e42be97e9f5fe6085f/docs/Screenshot%202026-12-23%20150906.png)
 
 ### PPE Detection
-![Detection](docs/screenshots/detection.png)
+![Detection]([docs/screenshots/detection.png](https://github.com/MuhammadAreebKhadim/construct_AI/blob/902bc4ff3c91af79866e37e42be97e9f5fe6085f/docs/Screenshot%202026-12-23%20151042.png))
 
 ### Site Management
-![Sites](docs/screenshots/sites.png)
+![Sites](https://github.com/MuhammadAreebKhadim/construct_AI/blob/902bc4ff3c91af79866e37e42be97e9f5fe6085f/docs/Screenshot%202026-12-23%20150938.png)
 
 ### Violations
-![Violations](docs/screenshots/violations.png)
+![Violations](https://github.com/MuhammadAreebKhadim/construct_AI/blob/902bc4ff3c91af79866e37e42be97e9f5fe6085f/docs/Screenshot%202026-12-23%20151123.png)
 
 ---
 
