@@ -1,0 +1,82 @@
+# ConstructAI eval_v1 Dataset Configuration
+# YOLO format dataset for model evaluation
+# Milestone 3.4: Ground Truth Dataset Creation & Validation
+
+# Dataset paths (relative to this file)
+path: E:/construct_AI/backend/validation_datasets/eval_v1  # Root directory
+train: images/val  # No separate training (evaluation only)
+val: images/val    # Validation split
+test: images/test  # Test split (empty for now)
+
+# Class information (14 classes - must match model)
+nc: 14
+names:
+  0: person
+  1: hardhat
+  2: no-hardhat
+  3: safety vest
+  4: no-safety vest
+  5: no-mask
+  6: gloves
+  7: safety shoes
+  8: excavator
+  9: wheel loader
+  10: dump truck
+  11: goggles
+  12: no-goggles
+  13: no-gloves
+
+# Dataset metadata
+dataset_name: eval_v1
+dataset_version: "1.0"
+dataset_purpose: "Independent evaluation of construction-site-safety-hazards model v0.3"
+
+# Source information
+source_dataset: "Simuletic CCTV PPE Compliance Detection"
+source_license: "CC BY-NC 4.0"
+source_url: "https://huggingface.co/datasets/Simuletic/cctv-ppe-compliance-detection-dataset"
+
+# Statistics (val split)
+total_images: 38
+total_annotations: 360
+avg_annotations_per_image: 9.47
+
+# Class distribution (val split - only classes present)
+class_distribution:
+  person: 77
+  hardhat: 59
+  no-hardhat: 22
+  safety_vest: 68
+  no-safety_vest: 9
+  gloves: 87
+  no-gloves: 38
+
+# Classes not present in this dataset
+missing_classes:
+  - no-mask (class 5)
+  - safety shoes (class 7)
+  - excavator (class 8)
+  - wheel loader (class 9)
+  - dump truck (class 10)
+  - goggles (class 11)
+  - no-goggles (class 12)
+
+# Evaluation notes
+notes: |
+  - 38 validation images from Simuletic CCTV dataset
+  - 360 total annotations (9.47 per image)
+  - Covers: person, hardhat, no-hardhat, safety vest, no-safety vest, gloves, no-gloves
+  - Missing: equipment classes (excavator, loader, truck), safety shoes, goggles
+  - License: Non-commercial use only (CC BY-NC 4.0)
+  - Training overlap: LOW (independent synthetic dataset)
+
+# Citation
+citation: |
+  @dataset{constructai_eval_v1,
+    title     = {ConstructAI Evaluation Dataset v1},
+    author    = {ConstructAI Team},
+    year      = {2025},
+    purpose   = {Independent evaluation of construction safety AI model},
+    source    = {Simuletic CCTV PPE Compliance Dataset},
+    license   = {CC BY-NC 4.0}
+  }

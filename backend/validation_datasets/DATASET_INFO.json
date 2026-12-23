@@ -1,0 +1,99 @@
+{
+  "validation_purpose": "Independent testing of constructelligence/construction-site-safety-hazards v0.3",
+  "model_training_data": [
+    "Construction Site Safety",
+    "construction-safety-gsnvg (RF100)",
+    "PPE detection 1",
+    "PPE_Dectection v4",
+    "excavators-czvg9 (RF100)"
+  ],
+  "validation_datasets": {
+    "ultralytics_construction_ppe": {
+      "name": "Ultralytics Construction-PPE",
+      "url": "https://docs.ultralytics.com/datasets/detect/construction-ppe/",
+      "license": "AGPL-3.0",
+      "source": "Ultralytics",
+      "classes": [
+        "Hardhat",
+        "Mask",
+        "NO-Hardhat",
+        "NO-Mask",
+        "NO-Safety Vest",
+        "Person",
+        "Safety Cone",
+        "Safety Vest",
+        "machinery",
+        "vehicle"
+      ],
+      "total_images": 2124,
+      "splits": {
+        "train": 1687,
+        "val": 284,
+        "test": 153
+      },
+      "note": "Part of model's training data - USE TEST SPLIT ONLY",
+      "overlap_risk": "HIGH - Model was fine-tuned on this dataset"
+    },
+    "simuletic_cctv": {
+      "name": "Simuletic CCTV PPE Compliance Detection",
+      "url": "https://huggingface.co/datasets/Simuletic/cctv-ppe-compliance-detection-dataset",
+      "license": "CC BY 4.0",
+      "source": "Simuletic",
+      "classes": [
+        "person",
+        "hardhat",
+        "no-hardhat",
+        "safety-vest",
+        "no-safety-vest"
+      ],
+      "total_images": "~500",
+      "note": "Independent dataset, permissive license",
+      "overlap_risk": "LOW - Different source"
+    }
+  },
+  "overlap_analysis": {
+    "ultralytics_construction_ppe": {
+      "overlap": "POSSIBLE",
+      "reason": "Ultralytics datasets may share images with training sources",
+      "recommendation": "Use test split only, verify no duplicates",
+      "safe_to_use": "CONDITIONAL"
+    },
+    "simuletic_cctv": {
+      "overlap": "UNLIKELY",
+      "reason": "Independent CCTV footage, different source",
+      "recommendation": "Safe for independent validation",
+      "safe_to_use": "YES"
+    }
+  },
+  "selection_criteria": {
+    "lighting": [
+      "bright outdoor",
+      "overcast",
+      "indoor/shadowed",
+      "low light"
+    ],
+    "camera_angles": [
+      "ground level",
+      "elevated/surveillance",
+      "close-up",
+      "distant"
+    ],
+    "worker_distance": [
+      "close (<5m)",
+      "medium (5-10m)",
+      "far (>10m)"
+    ],
+    "ppe_conditions": [
+      "full PPE (hardhat + vest)",
+      "partial PPE (hardhat only)",
+      "partial PPE (vest only)",
+      "no visible PPE",
+      "mixed groups"
+    ]
+  },
+  "requirements": {
+    "minimum_images": 50,
+    "recommended_images": 100,
+    "per_category_minimum": 10
+  }
+}

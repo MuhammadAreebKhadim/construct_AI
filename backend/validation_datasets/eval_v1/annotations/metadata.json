@@ -1,0 +1,80 @@
+{
+  "conversion_timestamp": "2026-12-14T12:32:19.872864",
+  "source_dataset": "Simuletic CCTV PPE Compliance Detection",
+  "source_path": "E:\\construct_AI\\backend\\validation_datasets\\simuletic_cctv",
+  "target_path": "E:\\construct_AI\\backend\\validation_datasets\\eval_v1",
+  "class_mapping": {
+    "0": {
+      "simuletic_class": "person",
+      "model_class_id": 0,
+      "model_class_name": "person"
+    },
+    "1": {
+      "simuletic_class": "hardhat",
+      "model_class_id": 1,
+      "model_class_name": "hardhat"
+    },
+    "2": {
+      "simuletic_class": "hardhat_wrong",
+      "model_class_id": 2,
+      "model_class_name": "no-hardhat"
+    },
+    "3": {
+      "simuletic_class": "no_hardhat",
+      "model_class_id": 2,
+      "model_class_name": "no-hardhat"
+    },
+    "4": {
+      "simuletic_class": "vest",
+      "model_class_id": 3,
+      "model_class_name": "safety vest"
+    },
+    "5": {
+      "simuletic_class": "vest_wrong",
+      "model_class_id": 4,
+      "model_class_name": "no-safety vest"
+    },
+    "6": {
+      "simuletic_class": "no_vest",
+      "model_class_id": 4,
+      "model_class_name": "no-safety vest"
+    },
+    "7": {
+      "simuletic_class": "gloves",
+      "model_class_id": 6,
+      "model_class_name": "gloves"
+    },
+    "8": {
+      "simuletic_class": "no_gloves",
+      "model_class_id": 13,
+      "model_class_name": "no-gloves"
+    }
+  },
+  "statistics": {
+    "images_converted": 38,
+    "annotations_converted": 360,
+    "source_class_distribution": {
+      "person": 77,
+      "hardhat": 59,
+      "hardhat_wrong": 8,
+      "no_hardhat": 14,
+      "vest": 68,
+      "vest_wrong": 4,
+      "no_vest": 5,
+      "gloves": 87,
+      "no_gloves": 38
+    },
+    "target_class_distribution": {
+      "person": 77,
+      "hardhat": 59,
+      "no-hardhat": 22,
+      "safety vest": 68,
+      "no-safety vest": 9,
+      "gloves": 87,
+      "no-gloves": 38
+    }
+  },
+  "license": "CC BY-NC 4.0",
+  "attribution": "Simuletic (https://simuletic.com)",
+  "note": "Converted for independent model evaluation. Non-commercial use only."
+}

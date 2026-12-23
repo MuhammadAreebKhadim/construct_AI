@@ -1,0 +1,210 @@
+{
+  "evaluation_timestamp": "2026-12-14T20:15:48.945471",
+  "model": {
+    "name": "construction-site-safety-hazards",
+    "version": "v0.3",
+    "architecture": "YOLOv8s",
+    "path": "E:\\construct_AI\\backend\\models\\construction-site-safety-hazards\\buildvision-hazards-v0.3.pt",
+    "parameters": "11.1M"
+  },
+  "dataset": {
+    "name": "eval_v1",
+    "root": "E:\\construct_AI\\backend\\validation_datasets\\eval_v1",
+    "split": "val",
+    "total_images": 38,
+    "total_annotations": 360
+  },
+  "evaluation_config": {
+    "image_size": 640,
+    "confidence_threshold": 0.001,
+    "iou_threshold": 0.6
+  },
+  "overall_metrics": {
+    "mAP@50": 0.4587502306509474,
+    "mAP@50-95": 0.21784744188380267,
+    "precision": 0.7183162854911205,
+    "recall": 0.44970269538497043
+  },
+  "per_class_metrics": {
+    "person": {
+      "class_id": 0,
+      "precision": 0.8807691030388971,
+      "recall": 1.0,
+      "mAP@50": 1.0,
+      "mAP@50-95": 0.5949399985690877,
+      "is_critical": false
+    },
+    "hardhat": {
+      "class_id": 1,
+      "precision": 0.5284260852568903,
+      "recall": 0.6779661016949152,
+      "mAP@50": 0.5046847796029962,
+      "mAP@50-95": 0.11933510609741745,
+      "is_critical": false
+    },
+    "no-hardhat": {
+      "class_id": 2,
+      "precision": 0.7988107876979048,
+      "recall": 0.18073707972536796,
+      "mAP@50": 0.37343734373437343,
+      "mAP@50-95": 0.07173842384238424,
+      "is_critical": true
+    },
+    "safety vest": {
+      "class_id": 3,
+      "precision": 0.9553238443627681,
+      "recall": 0.9558823529411765,
+      "mAP@50": 0.9574299647448753,
+      "mAP@50-95": 0.5532678256907869,
+      "is_critical": false
+    },
+    "no-safety vest": {
+      "class_id": 4,
+      "precision": 0.8648841780813834,
+      "recall": 0.3333333333333333,
+      "mAP@50": 0.3756995264743866,
+      "mAP@50-95": 0.18565073898694218,
+      "is_critical": true
+    },
+    "no-mask": {
+      "class_id": 5,
+      "precision": 1.0,
+      "recall": 0.0,
+      "mAP@50": 0.0,
+      "mAP@50-95": 0.0,
+      "is_critical": true
+    },
+    "gloves": {
+      "class_id": 6,
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP@50": 0.0,
+      "mAP@50-95": 0.0,
+      "is_critical": false
+    },
+    "safety shoes": {
+      "class_id": 7,
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP@50": 0.0,
+      "mAP@50-95": 0.0,
+      "is_critical": false
+    },
+    "excavator": {
+      "class_id": 8,
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP@50": 0.0,
+      "mAP@50-95": 0.0,
+      "is_critical": false
+    },
+    "wheel loader": {
+      "class_id": 9,
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP@50": 0.0,
+      "mAP@50-95": 0.0,
+      "is_critical": false
+    },
+    "dump truck": {
+      "class_id": 10,
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP@50": 0.0,
+      "mAP@50-95": 0.0,
+      "is_critical": false
+    },
+    "goggles": {
+      "class_id": 11,
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP@50": 0.0,
+      "mAP@50-95": 0.0,
+      "is_critical": false
+    },
+    "no-goggles": {
+      "class_id": 12,
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP@50": 0.0,
+      "mAP@50-95": 0.0,
+      "is_critical": true
+    },
+    "no-gloves": {
+      "class_id": 13,
+      "precision": 0.0,
+      "recall": 0.0,
+      "mAP@50": 0.0,
+      "mAP@50-95": 0.0,
+      "is_critical": true
+    }
+  },
+  "safety_critical_analysis": {
+    "classes": [
+      "no-hardhat",
+      "no-safety vest",
+      "no-mask",
+      "no-goggles",
+      "no-gloves"
+    ],
+    "metrics": {
+      "no-hardhat": {
+        "class_id": 2,
+        "precision": 0.7988107876979048,
+        "recall": 0.18073707972536796,
+        "mAP@50": 0.37343734373437343,
+        "mAP@50-95": 0.07173842384238424,
+        "is_critical": true
+      },
+      "no-safety vest": {
+        "class_id": 4,
+        "precision": 0.8648841780813834,
+        "recall": 0.3333333333333333,
+        "mAP@50": 0.3756995264743866,
+        "mAP@50-95": 0.18565073898694218,
+        "is_critical": true
+      },
+      "no-mask": {
+        "class_id": 5,
+        "precision": 1.0,
+        "recall": 0.0,
+        "mAP@50": 0.0,
+        "mAP@50-95": 0.0,
+        "is_critical": true
+      },
+      "no-goggles": {
+        "class_id": 12,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP@50": 0.0,
+        "mAP@50-95": 0.0,
+        "is_critical": true
+      },
+      "no-gloves": {
+        "class_id": 13,
+        "precision": 0.0,
+        "recall": 0.0,
+        "mAP@50": 0.0,
+        "mAP@50-95": 0.0,
+        "is_critical": true
+      }
+    },
+    "avg_precision": 0.5327389931558576,
+    "avg_recall": 0.10281408261174026,
+    "note": "Safety-critical classes detect MISSING PPE. High recall is essential to avoid missing violations."
+  },
+  "limitations": [
+    "Small dataset (38 validation images)",
+    "Synthetic data only (Simuletic CCTV)",
+    "Missing 7 of 14 model classes",
+    "No equipment classes in evaluation",
+    "May not represent real-world performance"
+  ],
+  "recommendations": [
+    "Expand dataset to 200+ real construction site images",
+    "Add equipment detection evaluation (excavator, loader, truck)",
+    "Validate on diverse lighting conditions",
+    "Test on different camera angles and distances",
+    "Consider full Simuletic dataset ($590) for comprehensive evaluation"
+  ]
+}

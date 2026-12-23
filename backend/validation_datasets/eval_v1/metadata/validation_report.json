@@ -1,0 +1,105 @@
+{
+  "dataset_root": "E:\\construct_AI\\backend\\validation_datasets\\eval_v1",
+  "split": "val",
+  "validation_timestamp": "2026-12-14T12:32:30.249247",
+  "validation_results": [
+    {
+      "passed": true,
+      "message": "Directory structure valid",
+      "details": null
+    },
+    {
+      "passed": true,
+      "message": "All 38 images have matching labels in val split",
+      "details": {
+        "image_count": 38,
+        "label_count": 38
+      }
+    },
+    {
+      "passed": true,
+      "message": "All class IDs valid in val split (360 annotations)",
+      "details": {
+        "total_annotations": 360
+      }
+    },
+    {
+      "passed": true,
+      "message": "All 360 bounding boxes valid in val split",
+      "details": {
+        "total_boxes": 360
+      }
+    },
+    {
+      "passed": true,
+      "message": "No duplicate images found in val split (38 unique images)",
+      "details": {
+        "unique_images": 38
+      }
+    },
+    {
+      "passed": true,
+      "message": "Class distribution calculated for val split",
+      "details": {
+        "total_classes_present": 7,
+        "total_annotations": 360,
+        "class_distribution": {
+          "person": 77,
+          "hardhat": 59,
+          "no-hardhat": 22,
+          "safety vest": 68,
+          "no-safety vest": 9,
+          "gloves": 87,
+          "no-gloves": 38
+        },
+        "missing_classes": [
+          "no-mask",
+          "safety shoes",
+          "excavator",
+          "wheel loader",
+          "dump truck",
+          "goggles",
+          "no-goggles"
+        ],
+        "low_count_classes": {
+          "no-safety vest": 9
+        },
+        "warnings": [
+          "Missing 7 classes: [5, 7, 8, 9, 10, 11, 12]",
+          "1 classes below minimum threshold (10): [('no-safety vest', 9)]"
+        ]
+      }
+    }
+  ],
+  "statistics": {
+    "total_images": 38,
+    "total_labels": 38,
+    "total_annotations": 360,
+    "class_distribution": {
+      "0": 77,
+      "1": 59,
+      "3": 68,
+      "6": 87,
+      "2": 22,
+      "13": 38,
+      "4": 9
+    },
+    "images_per_class": {
+      "0": 38,
+      "1": 36,
+      "3": 36,
+      "6": 31,
+      "2": 18,
+      "13": 17,
+      "4": 9
+    },
+    "avg_annotations_per_image": 9.473684210526315,
+    "min_annotations": 4,
+    "max_annotations": 24,
+    "invalid_boxes": 0,
+    "duplicate_images": 0
+  },
+  "warnings": [],
+  "errors": [],
+  "passed_all": true
+}

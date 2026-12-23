@@ -1,0 +1,108 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+MANIFEST
+venv/
+.venv/
+env/
+ENV/
+backend/venv/
+backend/.venv/
+
+# Database
+*.db
+*.sqlite3
+*.sql
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+.pnpm-store/
+dist/
+dist-ssr/
+*.local
+
+# Frontend build
+frontend/dist/
+frontend/.vite/
+
+# Uploads and processed files
+backend/uploads/
+backend/processed/
+
+# AI Models (too large for git)
+backend/models/
+*.pt
+*.pth
+*.onnx
+
+# Logs
+*.log
+logs/
+
+# OS
+Thumbs.db
+.DS_Store
+
+# Tests
+.pytest_cache/
+.coverage
+htmlcov/
+.tox/
+coverage.xml
+*.cover
+
+# Alembic
+backend/alembic/versions/*.pyc
+
+# Project documentation/reports (exclude ALL MD files except essential ones)
+*.md
+!README.md
+!CONTRIBUTING.md
+!LICENSE.md
+
+# Test and utility scripts (exclude from repo)
+test_login.ps1
+reset_passwords.py
+start_servers.ps1
+compare_recalls.py
+analyze_*.py
+check_*.py
+create_test_*.py
+validate_*.py
+backend/app/models/archive/
+backend/alembic/versions/archive/

@@ -1,0 +1,21 @@
+from typing import Optional
+from sqlalchemy.orm import Session
+
+from app.models.user import User
+from app.repositories.base import BaseRepository
+
+
+class UserRepository(BaseRepository[User]):
+    def __init__(self, db: Session):
+        super().__init__(User, db)
+    
+    def get_by_email(self, email: str) -> Optional[User]:
+        """Get user by email address."""
+        return self.db.query(User).filter(User.email == email).first()
+    
+    def email_exists(self, email: str, exclude_id: Optional[int] = None) -> bool:
+        """Check if email already exists."""
+        query = self.db.query(User.id).filter(User.email == email)
+        if exclude_id:
+            query = query.filter(User.id != exclude_id)
+        return query.first() is not None

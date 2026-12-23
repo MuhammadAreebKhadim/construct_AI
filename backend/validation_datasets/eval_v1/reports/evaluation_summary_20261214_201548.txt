@@ -1,0 +1,23 @@
+======================================================================
+EVAL_V1 EVALUATION SUMMARY
+======================================================================
+Model: construction-site-safety-hazards v0.3
+Dataset: eval_v1
+Evaluation Date: 2026-12-14T20:15:48.945471
+
+Overall Metrics:
+  mAP@50:     0.4588
+  mAP@50-95:  0.2178
+  Precision:  0.7183
+  Recall:     0.4497
+
+Safety-Critical Classes (Missing PPE):
+  Avg Precision: 0.5327
+  Avg Recall:    0.1028
+
+Limitations:
+  - Small dataset (38 validation images)
+  - Synthetic data only (Simuletic CCTV)
+  - Missing 7 of 14 model classes
+  - No equipment classes in evaluation
+  - May not represent real-world performance
