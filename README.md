@@ -8,29 +8,27 @@
 
 An AI-powered construction site safety monitoring system that uses YOLOv8 for real-time Personal Protective Equipment (PPE) detection and violation tracking.
 
-![ConstructAI Banner](docs/images/banner.png)
-
 ## 🌟 Features
 
-### 🤖 AI-Powered PPE Detection
+### AI-Powered PPE Detection
 - **Real-time Detection**: YOLOv8s model detecting 14 safety classes
 - **PPE Classes**: Hardhat, safety vest, gloves, mask detection
 - **Violation Detection**: Automatic detection of missing or incorrect PPE
 - **Confidence Scoring**: Adjustable thresholds for different safety equipment
 
-### 🏗️ Construction Site Management
+### Construction Site Management
 - **Multi-Site Support**: Manage multiple construction sites from one dashboard
 - **Site Status Tracking**: Active, inactive, and under-review site monitoring
 - **Location Management**: GPS coordinates and address tracking
 - **Site Analytics**: Performance metrics and safety statistics
 
-### 🔍 Safety Inspections
+### Safety Inspections
 - **Scheduled Inspections**: Plan and assign safety inspections
 - **Inspector Assignment**: Role-based inspector allocation
 - **Inspection History**: Complete audit trail of all inspections
 - **Status Tracking**: Scheduled, in-progress, completed, and cancelled states
 
-### ⚠️ Violation Management
+### Violation Management
 - **Automatic Detection**: AI-powered violation identification
 - **Severity Levels**: Critical, high, medium, and low classification
 - **Resolution Workflow**: Track violations from detection to resolution
@@ -42,7 +40,7 @@ An AI-powered construction site safety monitoring system that uses YOLOv8 for re
 - **Trend Analysis**: Identify patterns in safety violations
 - **Export Options**: PDF and Excel report generation
 
-### 👥 User Management
+### User Management
 - **Role-Based Access Control**: Admin, Site Manager, Safety Officer roles
 - **JWT Authentication**: Secure token-based authentication
 - **User Profiles**: Manage user information and permissions
@@ -249,7 +247,7 @@ PATCH  /api/v1/violations/{id}/resolve  # Resolve violation
 
 ---
 
-## 🤖 AI Model Information
+## AI Model Information
 
 ### YOLOv8s PPE Detection Model
 
@@ -350,7 +348,7 @@ npm test
 ![Dashboard](https://github.com/MuhammadAreebKhadim/construct_AI/blob/902bc4ff3c91af79866e37e42be97e9f5fe6085f/docs/Screenshot%202026-12-23%20150906.png)
 
 ### PPE Detection
-![Detection]([docs/screenshots/detection.png](https://github.com/MuhammadAreebKhadim/construct_AI/blob/902bc4ff3c91af79866e37e42be97e9f5fe6085f/docs/Screenshot%202026-12-23%20151042.png))
+![Detection](https://github.com/MuhammadAreebKhadim/construct_AI/blob/772012656c56fcf161df7be77e49ddad8d5dfd52/docs/Screenshot%202026-12-23%20151042.png)
 
 ### Site Management
 ![Sites](https://github.com/MuhammadAreebKhadim/construct_AI/blob/902bc4ff3c91af79866e37e42be97e9f5fe6085f/docs/Screenshot%202026-12-23%20150938.png)
